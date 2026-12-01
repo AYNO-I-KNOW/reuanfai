@@ -212,3 +212,38 @@
 
 /* Inline validation message under its field (same red as profile/payment errors, 6.5:1 on white). Direct grid children pull up from the 24px field gap. */
 .fieldError{margin:8px 0 0;font-size:13px;line-height:20px;font-weight:500;color:#b3261e}.wizardFields>.fieldError{margin-top:-16px}.wizardFields input[aria-invalid=true]{border-color:#b3261e}
+
+.demoActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.demoSkip {
+  min-height: 44px;
+  padding: 4px 0 4px 8px;
+  border: 0;
+  background: transparent;
+  color: #625d70;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.demoSkip:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 540px) {
+  .content:has(> .demoActionsIntro) {
+    position: relative;
+  }
+
+  .demoActionsIntro {
+    position: absolute;
+    top: calc(18px + env(safe-area-inset-top, 0px));
+    right: 16px;
+    z-index: 1;
+  }
+}
